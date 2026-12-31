@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "places": [
   {
    "id": "manhattan",
@@ -11,7 +11,7 @@
    "houses": 48236,
    "mb": 9.2,
    "ready": true,
-   "code": "4ZKKN-0BA03-0BBB6-2CHJD-HDHJ8-MC2JN-Q2H1K-MZP42-V4CSB-M28M8-GQH80-432HN-008GJ-D7R0",
+   "code": "4ZKKN-0BA03-GBBPK-2E9JX-HDHJ6-HHQGH-8R55B-E5233-SP486-408HD-DCB80-432HN-008GJ-DT9N",
    "pic": "manhattan.webp"
   },
   {
@@ -24,7 +24,7 @@
    "houses": 31686,
    "mb": 6.1,
    "ready": true,
-   "code": "4W0FG-HHT93-0BBV8-1NMYA-P0YA4-39Q89-M4ZCQ-B9360-6JV20-0N008-866G0-X",
+   "code": "4W0FG-HHT93-GBB6R-1QAST-V9164-39Q8C-0C72T-X8V69-T5Y20-0N008-866D5-T",
    "pic": "golden-gate.webp"
   },
   {
@@ -37,7 +37,7 @@
    "houses": 40820,
    "mb": 9,
    "ready": true,
-   "code": "5CG3S-STFM3-0BCSB-2ES9D-RSG72-Q9TTD-D03H6-13J2W-W1678-3JRKE-CSB80-2222D-00886-4C4C",
+   "code": "5CG3S-STFM3-GBC4V-3DSMX-GX616-PG1RE-MRHHH-8MJB8-BD4RR-508HQ-62S80-221HD-00888-5B25",
    "pic": "kassel.webp"
   },
   {
@@ -50,7 +50,7 @@
    "houses": 54210,
    "mb": 9.5,
    "ready": true,
-   "code": "5B141-SJG03-0BB27-2D5FX-E5NB2-JEST6-CHQ1F-4ZE3W-APMRG-868PE-EYH80-2321X-00886-707G",
+   "code": "5B141-SJG03-GBBDM-2DSQD-9DDV4-NAMJD-PA8H7-DZY2V-1CW7M-66DH0-GCH80-2321X-00886-7G5Q",
    "pic": "frankfurt.webp"
   },
   {
@@ -61,10 +61,10 @@
    "lon": 175.045,
    "km": 8,
    "houses": 27457,
-   "mb": 7.2,
-   "ready": false,
-   "pic": "whanganui.webp",
-   "code": "1X41V-CB7J3-0BACT-TJDKE-BENT5-5A458-4SWB3-HZJW4-G15VP-FT42S-66801-0RP00-444TG-C"
+   "mb": 7.1,
+   "ready": true,
+   "code": "1X41V-CB7J3-GBB0X-4TBKV-JVNEN-0K7HA-SWAAN-MYC7E-SZ8GH-9NS4Y-V95G0-86R02-3TX8",
+   "pic": "whanganui.webp"
   },
   {
    "id": "millau",
@@ -75,9 +75,9 @@
    "km": 8,
    "houses": 9786,
    "mb": 4.9,
-   "ready": false,
-   "pic": "millau.webp",
-   "code": "53NG1-QVAC3-0BBG1-3DNDX-GH256-G8XGF-2ZY1J-492B9-3Q8SG-6KRK1-7MH80-221H5-008GC-7NZX"
+   "ready": true,
+   "code": "53NG1-QVAC3-GBBVE-3G9JD-P57H7-8BGGF-2ZY1G-MT5B8-C52S6-5Y8K1-7MH80-221H5-008GC-7322",
+   "pic": "millau.webp"
   },
   {
    "id": "valparaiso",
@@ -87,10 +87,10 @@
    "lon": -71.6,
    "km": 8,
    "houses": 69235,
-   "mb": 7,
-   "ready": false,
-   "pic": "valparaiso.webp",
-   "code": "25GSS-12K03-0BAME-3PGSD-QE039-YJ2RR-AR5HR-PRTBW-J4PR8-9KCGT-CFS80-232HN-00GC8-80DS"
+   "mb": 6,
+   "ready": true,
+   "code": "25GSS-12K03-GBCH4-3DNTD-SY5J8-TDAGK-X45HK-SPKBH-DHMSJ-5HWMY-H1H80-232HN-00GC8-89KF",
+   "pic": "valparaiso.webp"
   },
   {
    "id": "kingston",
@@ -100,10 +100,10 @@
    "lon": -73.95,
    "km": 8,
    "houses": 4085,
-   "mb": 5.5,
-   "ready": false,
-   "pic": "kingston.webp",
-   "code": "513CH-0BMM3-0BB78-KW9K9-NBH8M-AF42E-KGH9F-FZ124-WCTD0-ME5P3-8GT01-H0MCR-022PM-0"
+   "mb": 5.4,
+   "ready": true,
+   "code": "513CH-0BMM3-GBBJN-KPDF7-2BGGJ-TZWKE-REG7B-66GNB-121D9-9WAY9-NMA01-H0MCR-02203-H",
+   "pic": "kingston.webp"
   }
  ]
 }
