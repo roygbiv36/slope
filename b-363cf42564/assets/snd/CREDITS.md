@@ -1,0 +1,92 @@
+# Recorded sounds in SLOPE
+
+Real recordings only, no voices. No free recording of the Russian 125 mm gun was found: other real cannons of the USC library stand for it (gun_125). The 30 mm guns are an American 25 mm M242 played seven per cent slower. The FPV drone is a small shrill hobby quadcopter, not a combat drone. The 155 mm gun is recorded from a film with a K9 and an Archer; the 152 mm is the USC library's eight inch gun. The engine of the K2 and K9 is that of a Leopard 2A4 (same maker); the Russian tank engine is an unnamed tank from US government film. All were cut, freed of rumble, laid over one another, levelled, filtered as air filters over distance, and encoded as AAC.
+
+- "12th CAB's AH-64D Apache Longbow at the Żagań Training Area (21-06-2018).webm" by Charles Rosemond, Public domain. https://commons.wikimedia.org/wiki/File:12th_CAB%27s_AH-64D_Apache_Longbow_at_the_%C5%BBaga%C5%84_Training_Area_%2821-06-2018%29.webm. Used for: heli_a.
+- "BROLL STINGER - ARCHER (UK) and K9 Moukari (Finnish) firing rounds.webm" by Senior Airman Joshua Fontenot, Public domain. https://commons.wikimedia.org/wiki/File:BROLL_STINGER_-_ARCHER_%28UK%29_and_K9_Moukari_%28Finnish%29_firing_rounds.webm. Used for: how_155_far, how_155_mid, how_155_near.
+- "Samsung Galaxy Smartphone, CU, Drone, Flying" by Nicholas A. Judy, The Designer's Choice UCS Collection, CC0 1.0. https://archive.org/details/Designers-Choice-Collection-Aircraft. Used for: drone_fpv.
+- "Dump Truck" by jberkuta14 (Freesound), CC0 1.0. https://freesound.org/s/134897/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: truck_idle.
+- "Construction site with a tractor" by antique98 (Freesound), CC0 1.0. https://freesound.org/s/160679/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: truck.
+- "Howitzer Artillery Gun Shot Sound Effect 02" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/161342/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: how_152_near.
+- "WAR-TANK, LEOPARD-ACCELERATION, TURBO-Leopard 2A4 engine acceleration, close by-0002.wav" by JoniHeinonen (Freesound), CC BY 3.0. https://freesound.org/s/161886/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: tank_a.
+- "Mk 46 30mm gun - single shot" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162258/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: gun_120_near.
+- "Explosion of mine-clearing line charge (MCLC)" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162261/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boom_big_near, boom_near.
+- "Firing 25mm from LAVS during training" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162262/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: auto_30_far, auto_30_mid.
+- "Explosive" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162265/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boom_small_near.
+- "M16 Single Shot 2.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162397/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
+- "F-35C Liftoff and Fly-by" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/162408/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_a.
+- "Sniper Rifle Shot [FpR3Ni1LSBg].flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/182051/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
+- "Distant Tank Shots.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/184275/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: auto_30_far, auto_30_mid, auto_30_near, gun_120_far, gun_120_mid, gun_120_near, hmg_127_end, hmg_127_mid.
+- "Driving Tank Engine.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/187676/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: tank_b.
+- "Helicopter Loop.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/187678/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: heli_b.
+- "Jet Plane Flyby.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/189446/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_b.
+- "Flat Button Clicks" by Phil25 (Freesound), CC0 1.0. https://freesound.org/s/202909/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: radio.
+- "Grasshopper05.WAV" by ThePriest909 (Freesound), CC0 1.0. https://freesound.org/s/209331/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_low.
+- "50 Cal MG" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/239138/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: hmg_127_end, hmg_127_far, hmg_127_mid, hmg_127_near.
+- "low winds.wav" by sherandu (Freesound), CC0 1.0. https://freesound.org/s/244296/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_high, air_low.
+- "Räjähdys, käsikranaatti / Explosion, hand grenade, an echoing explosion, exterior" by YleArkisto (Freesound), CC BY 3.0. https://freesound.org/s/256300/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boom_big_near.
+- "F16 takeoff 2.WAV" by Sandermotions (Freesound), CC0 1.0. https://freesound.org/s/276291/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_b.
+- "tit_warning_call_2007_04_25.wav" by reinsamba (Freesound), CC BY 3.0. https://freesound.org/s/34196/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: bird_tit.
+- "Helicopter 1.WAV" by ElementRS2 (Freesound), CC BY 3.0. https://freesound.org/s/343685/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: heli_b.
+- "Howth Wind" by elliotrambach (Freesound), CC0 1.0. https://freesound.org/s/351503/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_low.
+- "wind in bushes edited.wav" by mricken1 (Freesound), CC0 1.0. https://freesound.org/s/380941/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_high, air_low.
+- "yellow grass.wav" by hmoosher (Freesound), CC0 1.0. https://freesound.org/s/381194/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_high, air_low.
+- "Distent gunshot" by CosmicEmbers (Freesound), CC BY 3.0. https://freesound.org/s/387477/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_mid.
+- "Fire -massive no cracking.wav" by Aegersum (Freesound), CC0 1.0. https://freesound.org/s/387924/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: fire.
+- "dump truck engine work loud close pull away.wav" by kyles (Freesound), CC0 1.0. https://freesound.org/s/406194/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: truck.
+- "Firing Singleshot Rifle 1.wav" by DrinkingWindGames (Freesound), CC BY 3.0. https://freesound.org/s/410262/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
+- "Cranes 2.wav" by straget (Freesound), CC0 1.0. https://freesound.org/s/424137/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: bird_crane.
+- "Airplane/Tank Engine Sound" by 77Pacer (Freesound), CC0 1.0. https://freesound.org/s/425268/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: tank_b.
+- "M224 Mortar Impact Medium Distance 02" by Nanashi (Freesound), CC BY 3.0. https://freesound.org/s/426163/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boom_near.
+- "AR15 pistol shot" by michorvath (Freesound), CC0 1.0. https://freesound.org/s/427598/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
+- "great_tit.wav" by isbeorn (Freesound), CC0 1.0. https://freesound.org/s/429156/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: bird_tit.
+- "explosion_7.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67464/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: armour_near, boom_near, boom_small_near.
+- "explosion_7_no_echo.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67465/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boom_small_near.
+- "howitzer_gun_shot_2_no_echo.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67507/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: how_152_near, how_155_near.
+- "m1a1_abrams_canon_shot_1.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67519/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: gun_120_near.
+- "m240h_machine_gun_burst_recorded_behind_glass_1.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67573/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mg_762_end, mg_762_near.
+- "m240h_machine_gun_burst_recorded_behind_glass_3.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67575/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mg_762_near.
+- "m240h_machine_gun_burst_recorded_behind_glass_5.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67577/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mg_762_end, mg_762_near.
+- "m242_chain_gun_quick_burst_1.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67578/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: gun_125_near.
+- "m242_chain_gun_slow_burst_2.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67580/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: auto_30_mid, auto_30_near, gun_120_near, hmg_127_near.
+- "m242_chain_gun_slow_burst_3.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67581/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: auto_30_mid, auto_30_near, gun_125_near.
+- "machine_gun_burst_1_no_echo.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67583/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mg_762_end, mg_762_near.
+- "DRONE_001.wav, a small quadcopter outdoors" by Fredrik Svanstrom, Drone detection dataset, CC0 1.0. https://zenodo.org/records/5500576. Used for: drone_quad.
+- "DRONE_017.wav, a small quadcopter outdoors" by Fredrik Svanstrom, Drone detection dataset, CC0 1.0. https://zenodo.org/records/5500576. Used for: drone_quad.
+- "DRONE_018.wav, a small quadcopter outdoors" by Fredrik Svanstrom, Drone detection dataset, CC0 1.0. https://zenodo.org/records/5500576. Used for: drone_quad.
+- "AERORadio_Gas powered model airplane flies until motor_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_AIRCRAFT. Used for: drone_petrol.
+- "AERORckt_Small rocket launch_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_AIRCRAFT. Used for: launch_near.
+- "BLLTImpt_Heavy ammunition bullets flying overhead_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_BULLETS. Used for: whip_near.
+- "BLLTRico_Rifle ricochets_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_BULLETS. Used for: bounce_near.
+- "COMStatic_Shortwave radio with electrical noises &_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_COMMUNICATIONS. Used for: radio.
+- "DIRTMvmt_Falling rock & dirt debris_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_DIRT_SAND. Used for: boom_big_near, boom_near.
+- "EXPLReal_Dull explosion_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_mid.
+- "EXPLReal_Explosion with falling debris_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_near.
+- "EXPLReal_Grenade explodes_CHS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_small_near.
+- "EXPLReal_Hand grenade; 3 explosions_CHS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_small_near.
+- "EXPLReal_Heavy explosions; 2 takes_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far.
+- "EXPLReal_Land explosion_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_near.
+- "EXPLReal_Large explosion with debris_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: armour_near, boom_big_near, boom_near.
+- "EXPLReal_Medium distant explosions; cluster_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_mid.
+- "EXPLReal_Napalm bomb burning after hitting tank; flames_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: fire.
+- "EXPLReal_Single heavy explosions 1_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far, boom_mid.
+- "EXPLReal_Single heavy explosions 2_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far, boom_mid.
+- "EXPLReal_Violent explosion and debris; 2 takes_CHS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_big_near.
+- "FIREBurn_Fire burning in cornfield_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: fire.
+- "GUNArtl_Bazooka shooting_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: launch_far, launch_mid, launch_near.
+- "GUNAuto_Bren machine gun with canyon echo_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: mg_762_end.
+- "GUNAuto_Machine gun fire; not close; dull_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: mg_762_far, mg_762_mid.
+- "GUNAuto_distant sound of a Bren machine gun_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: mg_762_far.
+- "GUNCano_8? gun; cannon_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: gun_125_far, gun_125_mid, gun_125_near, how_152_far, how_152_mid, how_152_near, how_155_mid, how_155_near.
+- "GUNCano_Big cannon with reverb_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: gun_125_far, gun_125_mid, gun_125_near, how_152_near.
+- "GUNCano_Cannon fire; shells fall nearby_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: gun_120_near, gun_125_near.
+- "GUNCano_Cannon shot_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: gun_120_near, gun_125_mid, gun_125_near.
+- "GUNCano_Distant cannon fire_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: auto_30_far, boom_far, boom_mid, gun_120_far, gun_120_mid, gun_120_near, gun_125_far, gun_125_mid, gun_125_near, hmg_127_far, how_152_far, how_152_mid, how_152_near, how_155_far, how_155_mid, how_155_near, launch_far, launch_mid.
+- "GUNRif_Distant rifle shot with long reverb_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: rifle_mid.
+- "GUNRif_Mountain rifle with reverb_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: rifle_near.
+- "GUNRif_Rifle shot at some distance_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: rifle_mid.
+- "METLCrsh_Large hard metal crash; optical_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_METAL. Used for: armour_near.
+- "METLImpt_Metal barrel being hit with wooden hammer;_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_METAL. Used for: armour_near.
+- "METLImpt_Metal hits against metal; foley_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_METAL. Used for: bounce_near, tick_near.
+- "VEHCnst_Bulldozer_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_VEHICLES. Used for: ifv.
+- "VEHMil_Army tank starts drives_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_VEHICLES. Used for: tracks.
