@@ -61,10 +61,10 @@
    "lon": 175.045,
    "km": 8,
    "houses": 27457,
-   "mb": 7.2,
-   "ready": false,
-   "pic": "whanganui.webp",
-   "code": "1X41V-CB7J3-0BACT-TJDKE-BENT5-5A458-4SWB3-HZJW4-G15VP-FT42S-66801-0RP00-444TG-C"
+   "mb": 7.1,
+   "ready": true,
+   "code": "1X41V-CB7J3-GBB0X-4TBKV-JVNEN-0K7HA-SWAAN-MYC7E-SZ8GH-9NS4Y-V95G0-86R02-3TX8",
+   "pic": "whanganui.webp"
   },
   {
    "id": "millau",
@@ -75,9 +75,9 @@
    "km": 8,
    "houses": 9786,
    "mb": 4.9,
-   "ready": false,
-   "pic": "millau.webp",
-   "code": "53NG1-QVAC3-0BBG1-3DNDX-GH256-G8XGF-2ZY1J-492B9-3Q8SG-6KRK1-7MH80-221H5-008GC-7NZX"
+   "ready": true,
+   "code": "53NG1-QVAC3-GBBVE-3G9JD-P57H7-8BGGF-2ZY1G-MT5B8-C52S6-5Y8K1-7MH80-221H5-008GC-7322",
+   "pic": "millau.webp"
   },
   {
    "id": "valparaiso",
@@ -87,10 +87,10 @@
    "lon": -71.6,
    "km": 8,
    "houses": 69235,
-   "mb": 7,
-   "ready": false,
-   "pic": "valparaiso.webp",
-   "code": "25GSS-12K03-0BAME-3PGSD-QE039-YJ2RR-AR5HR-PRTBW-J4PR8-9KCGT-CFS80-232HN-00GC8-80DS"
+   "mb": 6,
+   "ready": true,
+   "code": "25GSS-12K03-GBCH4-3DNTD-SY5J8-TDAGK-X45HK-SPKBH-DHMSJ-5HWMY-H1H80-232HN-00GC8-89KF",
+   "pic": "valparaiso.webp"
   },
   {
    "id": "kingston",
@@ -100,10 +100,10 @@
    "lon": -73.95,
    "km": 8,
    "houses": 4085,
-   "mb": 5.5,
-   "ready": false,
-   "pic": "kingston.webp",
-   "code": "513CH-0BMM3-0BB78-KW9K9-NBH8M-AF42E-KGH9F-FZ124-WCTD0-ME5P3-8GT01-H0MCR-022PM-0"
+   "mb": 5.4,
+   "ready": true,
+   "code": "513CH-0BMM3-GBBJN-KPDF7-2BGGJ-TZWKE-REG7B-66GNB-121D9-9WAY9-NMA01-H0MCR-02203-H",
+   "pic": "kingston.webp"
   }
  ]
 }
