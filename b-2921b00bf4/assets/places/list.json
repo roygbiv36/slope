@@ -1,0 +1,109 @@
+{
+ "version": 7,
+ "places": [
+  {
+   "id": "manhattan",
+   "name": "Manhattan",
+   "country": "United States",
+   "lat": 40.7549,
+   "lon": -73.984,
+   "km": 8,
+   "houses": 48241,
+   "mb": 9.1,
+   "ready": true,
+   "code": "4ZKKN-0BA03-GBBPK-2E9JX-HDHJ6-HHQGH-8R55B-E5237-9ZC8K-P79JQ-84H80-432HN-008GJ-D2NC",
+   "pic": "manhattan.webp"
+  },
+  {
+   "id": "golden-gate",
+   "name": "Golden Gate",
+   "country": "United States",
+   "lat": 37.8076,
+   "lon": -122.4695,
+   "km": 8,
+   "houses": 31686,
+   "mb": 6.1,
+   "ready": true,
+   "code": "4W0FG-HHT93-GBB6R-1QAST-V9164-39Q8C-BD3JV-BAQ69-T5Y20-0N008-866FQ-T",
+   "pic": "golden-gate.webp"
+  },
+  {
+   "id": "kassel",
+   "name": "Kassel",
+   "country": "Germany",
+   "lat": 51.315,
+   "lon": 9.49,
+   "km": 8,
+   "houses": 40820,
+   "mb": 8.9,
+   "ready": true,
+   "code": "5CG3S-STFM3-GBC4V-3EXND-M5PJ7-RPTRG-4X91H-TH5B9-A9WRR-508HQ-62S80-221HD-00888-5E2H",
+   "pic": "kassel.webp"
+  },
+  {
+   "id": "frankfurt",
+   "name": "Frankfurt",
+   "country": "Germany",
+   "lat": 50.112,
+   "lon": 8.672,
+   "km": 8,
+   "houses": 54203,
+   "mb": 9.5,
+   "ready": true,
+   "code": "5B141-SJG03-GBBDM-3DSSX-X1HK9-VFZGM-PPXHX-0XTBT-MB4T3-2ARMH-9BH80-233J5-008GC-7F1T",
+   "pic": "frankfurt.webp"
+  },
+  {
+   "id": "whanganui",
+   "name": "Whanganui",
+   "country": "New Zealand",
+   "lat": -39.925,
+   "lon": 175.045,
+   "km": 8,
+   "houses": 27457,
+   "mb": 7.1,
+   "ready": true,
+   "code": "1X41V-CB7J3-GBB0X-4TBKV-JVNEJ-0WN5A-16F2N-MYC7E-SZ8GH-9NS3Y-WS5G0-86R02-32AT",
+   "pic": "whanganui.webp"
+  },
+  {
+   "id": "millau",
+   "name": "Millau",
+   "country": "France",
+   "lat": 44.08,
+   "lon": 3.022,
+   "km": 8,
+   "houses": 9786,
+   "mb": 5.9,
+   "ready": true,
+   "code": "53NG1-QVAC3-GBBVE-DSPJQ-DQ0S4-19R3J-538QQ-KTNKB-EDH80-221H5-008GC-77ZW",
+   "pic": "millau.webp"
+  },
+  {
+   "id": "valparaiso",
+   "name": "Valparaíso",
+   "country": "Chile",
+   "lat": -33.045,
+   "lon": -71.6,
+   "km": 8,
+   "houses": 69235,
+   "mb": 6.4,
+   "ready": true,
+   "code": "25GSS-12K03-GBCH4-3FHJD-KSPK7-1JERF-GVZ1J-S86B6-4A4RK-TMWJV-HDS80-232HN-00GC8-81PG",
+   "pic": "valparaiso.webp"
+  },
+  {
+   "id": "kingston",
+   "name": "Kingston, Hudson Valley",
+   "country": "United States",
+   "lat": 41.978,
+   "lon": -73.95,
+   "km": 8,
+   "houses": 4085,
+   "mb": 5.4,
+   "ready": true,
+   "code": "513CH-0BMM3-GBBJN-KVCV6-YEP0K-VR2H8-MY82V-MMGF0-KZ0Z2-KY2K4-58T01-H0MCR-022ZT-W",
+   "pic": "kingston.webp"
+  }
+ ]
+}
