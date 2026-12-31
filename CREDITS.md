@@ -38,6 +38,8 @@ Photographs in work/slope/village/ref were only looked at.
 Everything else is our own work, drawn by rule in `work/slope/soldiers/build`: clothes, gear, weapons, both camouflage prints, all movements on the ground.
 Photographs of uniforms and weapons were only looked at. None of them, and nothing cut out of them, is in the game.
 
+Mortars (LMP-2017, 2B14) and their crews: models and movements made by hand for this game. Photographs were only looked at for shape, proportions and how the men stand; nothing of them is in the game: polska-zbrojna.pl, dziennikzbrojny.pl, zbiam.pl, defence24.pl, milmag.pl (LMP-2017); vimpel-v.com, militarnyi.com, weaponsystems.net, www1.ru (2B14).
+
 ## Smoke and fire
 
 - Smoke, flame and burst sheets (assets/fire): made by our own simulation, work/slope/fire/bake/bake.mjs. No outside material.
