@@ -41,6 +41,12 @@ Photographs of uniforms and weapons were only looked at. None of them, and nothi
 Mortars (LMP-2017, 2B14) and their crews: models and movements made by hand for this game. Photographs were only looked at for shape, proportions and how the men stand; nothing of them is in the game: polska-zbrojna.pl, dziennikzbrojny.pl, zbiam.pl, defence24.pl, milmag.pl (LMP-2017); vimpel-v.com, militarnyi.com, weaponsystems.net, www1.ru (2B14).
 - assets/soldiers/mtp.png and ocp.png (British multi terrain, American print): drawn by rule by the team (work/slope/soldiers/build/camo4.mjs), no photograph and no foreign file in them. plc.sol, ruc.sol (commanders) and the movements peer, peer2, rope, ropeoff, hop, drive, mgsit, ring, sit, ride, dgun: made by hand by the team.
 
+## Flying helmets and rifles, 31 December 2026 (looked at, nothing copied)
+- Shapes built by hand in `build/flyers.mjs`, `build/guns.mjs`; no part of any photograph is in the game.
+- HGU-56/P: five product photographs; ZSh-7V: five photographs of one helmet. Files and pages in `work/slope/arsenal/truth/helmets/`, authors in its source.json.
+- M4A1, M249, L85A3: side views in `work/slope/arsenal/truth/guns_side/`, authors in its source.json.
+- Assumptions: that Polish AW149 crews wear the HGU-56/P (no source found); the whole Apache helmet except the place of the monocle before the right eye (no photograph we may use).
+
 ## Smoke and fire
 
 - Smoke, flame and burst sheets (assets/fire): made by our own simulation, work/slope/fire/bake/bake.mjs. No outside material.
@@ -168,7 +174,8 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "EXPLReal_Single heavy explosions 2_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far, boom_mid.
 - "EXPLReal_Violent explosion and debris; 2 takes_CHS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_big_near.
 - "FIREBurn_Fire burning in cornfield_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: fire.
-- "GLASCrsh_Small glass breaks_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GLASS. Used for: car_flat.
+- "GLASBrk_Small & medium glass breaking; many takes_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GLASS. Used for: pane.
+- "GLASCrsh_Small glass breaks_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GLASS. Used for: car_flat, pane.
 - "GUNArtl_Bazooka shooting_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: launch_far, launch_mid, launch_near, rocket_mid, rocket_near.
 - "GUNArtl_Mortar Fire; long reverb_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: tube_120_far, tube_120_mid, tube_120_near, tube_60_mid, tube_60_near, tube_82_mid.
 - "GUNArtl_Mortar fire_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: tube_120_near, tube_82_far, tube_82_mid, tube_82_near.
