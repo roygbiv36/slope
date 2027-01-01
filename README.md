@@ -6,6 +6,8 @@ NATO against Russia, in a war that has not happened: tanks, infantry fighting ve
 
 The battlefield can be any place on Earth. The game builds it from OpenStreetMap: real relief, roads, woods, rivers, bridges and houses at their real heights, up to skyscrapers.
 
+You can leave a battle and go on with it later: it is kept in your browser. A new version of the rules ends a battle that was kept.
+
 This is an early version and it is being worked on every day. It wants a computer with a real graphics card; on a phone it runs with less.
 
 **Play: https://roygbiv36.github.io/slope/**
