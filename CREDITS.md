@@ -46,6 +46,7 @@ Mortars (LMP-2017, 2B14) and their crews: models and movements made by hand for 
 - HGU-56/P: five product photographs; ZSh-7V: five photographs of one helmet. Files and pages in `work/slope/arsenal/truth/helmets/`, authors in its source.json.
 - M4A1, M249, L85A3: side views in `work/slope/arsenal/truth/guns_side/`, authors in its source.json.
 - Assumptions: that Polish AW149 crews wear the HGU-56/P (no source found); the whole Apache helmet except the place of the monocle before the right eye (no photograph we may use).
+- Crews leaving burning vehicles (climbc, hopc, landc, sternc, slidec, catchc and the bare-handed copies runbc, jogbc, divec, pronec): made by hand for this game in work/slope/soldiers/build/bail.mjs; the legs of the run are those of the run above (Carnegie Mellon University). Soot is drawn by rule, no picture.
 
 ## Smoke and fire
 
