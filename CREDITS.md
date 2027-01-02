@@ -92,7 +92,7 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "Distant Tank Shots.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/184275/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: auto_30_far, auto_30_mid, auto_30_near, gun_120_far, gun_120_mid, gun_120_near, hmg_127_end, hmg_127_mid.
 - "Driving Tank Engine.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/187676/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: tank_b.
 - "Helicopter Loop.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/187678/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: heli_b.
-- "Jet Plane Flyby.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/189446/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: glide, jet_b.
+- "Jet Plane Flyby.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/189446/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: glide, jet_b, jet_rear.
 - "Flat Button Clicks" by Phil25 (Freesound), CC0 1.0. https://freesound.org/s/202909/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: radio.
 - "Grasshopper05.WAV" by ThePriest909 (Freesound), CC0 1.0. https://freesound.org/s/209331/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_low.
 - "50 Cal MG" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/239138/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: hmg_127_end, hmg_127_far, hmg_127_mid, hmg_127_near.
@@ -101,13 +101,14 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "Tree stump breaks and falls.wav" by speedygonzo (Freesound), CC BY 3.0. https://freesound.org/s/257650/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: after_wood.
 - "Tree Branch breaking_1.wav" by speedygonzo (Freesound), CC BY 3.0. https://freesound.org/s/257652/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: after_wood.
 - "wind gust garden 150402_0572.wav" by klankbeeld (Freesound), CC BY 3.0. https://freesound.org/s/268928/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: wash.
-- "F16 takeoff 2.WAV" by Sandermotions (Freesound), CC0 1.0. https://freesound.org/s/276291/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_b.
+- "F16 takeoff 2.WAV" by Sandermotions (Freesound), CC0 1.0. https://freesound.org/s/276291/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_b, jet_rear.
 - "reed-grass in wind 02.wav" by klankbeeld (Freesound), CC BY 3.0. https://freesound.org/s/323629/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: wash.
 - "Wind blowing through leaves" by chrillz3r (Freesound), CC0 1.0. https://freesound.org/s/336652/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: wash.
 - "tit_warning_call_2007_04_25.wav" by reinsamba (Freesound), CC BY 3.0. https://freesound.org/s/34196/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: bird_tit.
 - "Helicopter 1.WAV" by ElementRS2 (Freesound), CC BY 3.0. https://freesound.org/s/343685/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: heli_b, heli_d.
 - "helicopter.L.wav" by nhaudio (Freesound), CC BY 3.0. https://freesound.org/s/346372/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: heli_far.
 - "Howth Wind" by elliotrambach (Freesound), CC0 1.0. https://freesound.org/s/351503/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_low.
+- "jet overhead.WAV" by rachaelbuchanan (Freesound), CC0 1.0. https://freesound.org/s/352134/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_rear.
 - "pile of boughs and branches breaks, close up, H6.wav" by Bini_trns (Freesound), CC0 1.0. https://freesound.org/s/354099/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: after_wood.
 - "destruction of tree branch.wav" by 13GPanska_Langerova_Lucie (Freesound), CC0 1.0. https://freesound.org/s/378292/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: after_wood.
 - "wind in bushes edited.wav" by mricken1 (Freesound), CC0 1.0. https://freesound.org/s/380941/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: air_high, air_low, wash.
@@ -116,7 +117,7 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "Tool-case - Close" by ldezem (Freesound), CC0 1.0. https://freesound.org/s/386402/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mortar_set.
 - "Tool-case - Big Tool-case close" by ldezem (Freesound), CC0 1.0. https://freesound.org/s/386404/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mortar_set.
 - "Distent gunshot" by CosmicEmbers (Freesound), CC BY 3.0. https://freesound.org/s/387477/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_mid.
-- "Fire -massive no cracking.wav" by Aegersum (Freesound), CC0 1.0. https://freesound.org/s/387924/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: fire.
+- "Fire -massive no cracking.wav" by Aegersum (Freesound), CC0 1.0. https://freesound.org/s/387924/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: blaze, fire, strip_near.
 - "Bump against metal plate 02 170704_1197.wav" by klankbeeld (Freesound), CC BY 3.0. https://freesound.org/s/400832/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: mortar_set.
 - "dump truck engine work loud close pull away.wav" by kyles (Freesound), CC0 1.0. https://freesound.org/s/406194/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: truck.
 - "Firing Singleshot Rifle 1.wav" by DrinkingWindGames (Freesound), CC BY 3.0. https://freesound.org/s/410262/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
@@ -131,6 +132,7 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "M224 Mortar Impact  Distant 03" by Nanashi (Freesound), CC BY 3.0. https://freesound.org/s/426167/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: burst_60_far.
 - "AR15 pistol shot" by michorvath (Freesound), CC0 1.0. https://freesound.org/s/427598/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: rifle_near.
 - "great_tit.wav" by isbeorn (Freesound), CC0 1.0. https://freesound.org/s/429156/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: bird_tit.
+- "F35 Jet Low-Flyby.mp3" by johnnythesalesman (Freesound), CC BY 3.0. https://freesound.org/s/431473/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: jet_rear.
 - "Boots gravel wind" by Vortichez (Freesound), CC0 1.0. https://freesound.org/s/432686/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: boots.
 - "explosion_7.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67464/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: armour_heat, armour_near, blades, boom_near, boom_small_near, burst_30, crack_mid, crack_near, strike_hard, strike_near.
 - "explosion_7_no_echo.flac" by qubodup (Freesound), CC0 1.0. https://freesound.org/s/67465/ by way of FSD50K, https://zenodo.org/records/4060432. Used for: armour_heat, blades, boom_small_near, burst_30.
@@ -170,11 +172,13 @@ Real recordings only, no voices. The gas turbine of the Abrams is a stand-in, a 
 - "EXPLReal_Large explosion with debris_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: after_street, armour_near, boom_big_near, boom_near, house_in, strike_hard.
 - "EXPLReal_Medium distant explosions; cluster_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_mid.
 - "EXPLReal_Napalm bomb burning after hitting tank; flames_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: fire.
-- "EXPLReal_Napalm bomb explosion_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: flare.
+- "EXPLReal_Napalm bomb explosion_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: flare, strip_near.
 - "EXPLReal_Single heavy explosions 1_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far, boom_mid.
 - "EXPLReal_Single heavy explosions 2_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_far, boom_mid.
 - "EXPLReal_Violent explosion and debris; 2 takes_CHS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_EXPLOSIONS. Used for: boom_big_near.
-- "FIREBurn_Fire burning in cornfield_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: fire.
+- "FIREBurn_Fire burning in cornfield_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: blaze, fire.
+- "FIREBurn_Fire burning with rumble; without crackle_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: blaze.
+- "FIREBurn_Heavy fire crackle_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_FIRE. Used for: blaze, strip_near.
 - "GLASBrk_Small & medium glass breaking; many takes_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GLASS. Used for: pane.
 - "GLASCrsh_Small glass breaks_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GLASS. Used for: car_flat, pane.
 - "GUNArtl_Bazooka shooting_CS_USC" by USC School of Cinematic Arts / Sunset Editorial, SSE Library, CC0 1.0. https://archive.org/details/SSE_Library_GUNS. Used for: launch_far, launch_mid, launch_near, rocket_mid, rocket_near.

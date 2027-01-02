@@ -2,7 +2,7 @@
 
 Real time strategy with modern combined arms. You choose a place, a side and a deck of units, and fight for the districts of that place: infantry takes them and infantry holds them, everything else gets it there and keeps it alive. First to 1000 points wins.
 
-NATO against Russia, in a war that has not happened: tanks, infantry fighting vehicles, infantry, howitzers, mortars, rocket launchers, air defence, helicopters, jets, glide bombs and the jammers against them, mines, reconnaissance and FPV drones. Sizes, weapons and ranges follow the real vehicles; driving is a little quicker than in life, so that the way to the front is short.
+NATO against Russia, in a war that has not happened: tanks, infantry fighting vehicles, infantry, howitzers, mortars, rocket launchers, air defence, helicopters, jets, fire bombs, glide bombs and the jammers against them, mines, reconnaissance and FPV drones. Sizes, weapons and ranges follow the real vehicles; driving is a little quicker than in life, so that the way to the front is short.
 
 The battlefield can be any place on Earth. The game builds it from OpenStreetMap: real relief, roads, woods, rivers, bridges and houses at their real heights, up to skyscrapers.
 
