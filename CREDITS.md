@@ -48,6 +48,12 @@ Mortars (LMP-2017, 2B14) and their crews: models and movements made by hand for 
 - Assumptions: that Polish AW149 crews wear the HGU-56/P (no source found); the whole Apache helmet except the place of the monocle before the right eye (no photograph we may use).
 - Crews leaving burning vehicles (climbc, hopc, landc, sternc, slidec, catchc and the bare-handed copies runbc, jogbc, divec, pronec): made by hand for this game in work/slope/soldiers/build/bail.mjs; the legs of the run are those of the run above (Carnegie Mellon University). Soot is drawn by rule, no picture.
 
+## Shoulder launchers, spade and the Sokol-3 team, 1 January 2027 (looked at, nothing copied)
+- K-Crusher and Yolka (hand-held interceptor launchers): shapes by hand in `build/ram.mjs`, sizes estimated. Looked at: reports with pictures at defence24.pl (K-Crusher) and aif.ru (Yolka).
+- The spade in the trench (`shovel.sol`): own make, no model.
+- The radio and the transport case of the Sokol-3 team (`rad.sol`, `dcase.sol`): own make in `build/radio.mjs`, no type meant, the case's size estimated. How the man kneels at the rail: after one photograph that Arsenal looked at (`work/slope/arsenal/truth/ru_sokol3/`, its source there); no part of it, no lettering and no sign of it is in the game.
+- All movements with them: made by hand for this game (`build/ram.mjs`, `build/rail.mjs`, the trench set).
+
 ## Smoke and fire
 
 - Smoke, flame and burst sheets (assets/fire): made by our own simulation, work/slope/fire/bake/bake.mjs. No outside material.
